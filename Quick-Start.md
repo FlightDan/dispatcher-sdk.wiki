@@ -2,7 +2,7 @@
 
 [English](Quick-Start) | [简体中文](Quick-Start-zh-CN) | [Home](Home)
 
-Use Python 3.10+ and a checkout containing the 0.6 preview. From its root:
+Use the 0.7.2 checkout with Python 3.10 or later. From its root:
 
 ```sh
 python -m venv .venv
@@ -13,18 +13,19 @@ Activate with `source .venv/bin/activate` on POSIX, or
 
 ```sh
 python -m pip install .
-python examples/kernel_task.py
+python examples/managed_task.py
 ```
 
 Expected output:
 
 ```text
-{'total': 60}
+42
 ```
 
-The [example](https://github.com/FlightDan/dispatcher-sdk/blob/main/examples/kernel_task.py) submits work, closes the Runtime,
-reopens the same SQLite database and executes the queued task. Its temporary
-storage is deleted on exit. Use persistent paths for real application recovery.
+The [example](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/examples/managed_task.py) uses `Dispatcher` to own the Runtime,
+background Host, deployment check and notification inbox. It submits one task
+with a stable request ID and waits for the persisted result. The temporary
+directory keeps the example self-contained; use a fixed path in an application.
 
 ## Run a script and receive its result
 
@@ -41,16 +42,16 @@ Wake conversation-42: succeeded
 report ready
 ```
 
-The [script example](https://github.com/FlightDan/dispatcher-sdk/blob/main/examples/sdk_script_wakeup.py) submits a task, runs it in
-the background, uses a callback to durably accept the notification, and reads stdout. It prints a
-message; connect your application's inbox consumer to the logic that continues
-the Agent workflow. Keep the host alive for background work. For native Windows
+The [script example](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/examples/sdk_script_wakeup.py) submits a task and runs it
+in the background. Its callback durably accepts the notification, and the
+example reads stdout. Connect your application's inbox consumer to the logic
+that continues the Agent workflow, and keep the host alive while work is pending.
+For native Windows
 requirements and recorded validation scope, see
-[platform status](https://github.com/FlightDan/dispatcher-sdk/blob/main/docs/WINDOWS_RUNTIME.md).
+[platform status](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/docs/WINDOWS_RUNTIME.md).
 
 ## Add your own task
 
-Start with the complete [atomic submission example](https://github.com/FlightDan/dispatcher-sdk/blob/main/docs/TASK_SUBMISSION.md).
-It creates a Run, submits a trusted function and demonstrates exact replay after
-a lost response. Copy the code from that example to keep its parameters consistent
-with your checkout, then read the [integration guide](Integration-Guide).
+Start with [managed tasks](Managed-Tasks). Use the lower-level
+[atomic submission guide](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/docs/TASK_SUBMISSION.md) when you need dependencies,
+waits or explicit Run decisions. Then read the [integration guide](Integration-Guide).
