@@ -10,19 +10,19 @@
 
 | 目标 | 先读 | 可运行示例 |
 | --- | --- | --- |
-| 运行一个托管本地任务 | [统一应用接口](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/docs/MANAGED_APPLICATION.md) | [托管任务](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/examples/managed_task.py) |
-| 查看执行活动并监督长时间任务 | [执行观测与监督](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/docs/EXECUTION_OBSERVABILITY.md) | [父子任务示例](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/examples/execution_observability.py) |
-| 持久化执行函数 | [SDK](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/docs/SDK.md) 与[公共 API](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/docs/PUBLIC_API.md) | [重开后执行排队任务](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/examples/kernel_task.py) |
-| 使用可重放身份提交任务 | [原子任务提交](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/docs/TASK_SUBMISSION.md) | 该指南中的完整示例 |
-| 执行脚本并通知 Agent | [脚本与唤醒](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/docs/SDK_SCRIPT_WAKEUPS.md)、[持久化收件箱](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/docs/NOTIFICATION_INBOX.md) | [脚本回调](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/examples/sdk_script_wakeup.py) |
-| 编排任务依赖 | [SDK 操作](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/docs/SDK.md) | [依赖任务](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/examples/dependent_tasks.py) |
-| 核对中断的外部操作 | [恢复](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/docs/SDK_RECOVERY.md) | [Effect 恢复](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/examples/effect_recovery.py) |
-| 原地继续失败或取消的 Run | [同 Run 恢复](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/docs/SDK.md#reopen-a-failed-run-in-place) | SDK 指南中的代码 |
-| 校验 LLM 输出并安排修复 | [输出契约](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/docs/SDK_OUTPUT_CONTRACTS.md) | 按该指南的应用校验流程接入 |
-| 消费审计事件 | [接入 FAQ](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/docs/SDK_INTEGRATION_FAQ.md) | [持久化审计](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/examples/durable_audit.py) |
-| 使用远程执行 | [沙箱运行时](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/docs/SANDBOX_RUNTIME.md)、[适配器](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/docs/SANDBOX_ADAPTERS.md) | 按指南配置对应服务 |
-| 查看 SQLite 积压和并发情况 | [SQLite 运维](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/docs/SQLITE_OPERATIONS.md) | 在目标主机运行并发基准脚本 |
-| 激活本地恢复副本 | [本地恢复](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/docs/LOCAL_RECOVERY.md) | [恢复演练](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/examples/local_restore.py) |
+| 运行一个托管本地任务 | [统一应用接口](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/MANAGED_APPLICATION.md) | [托管任务](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/examples/managed_task.py) |
+| 查看执行活动并监督长时间任务 | [执行观测与监督](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/EXECUTION_OBSERVABILITY.md) | [父子任务示例](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/examples/execution_observability.py) |
+| 持久化执行函数 | [SDK](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/SDK.md) 与[公共 API](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/PUBLIC_API.md) | [重开后执行排队任务](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/examples/kernel_task.py) |
+| 使用可重放身份提交任务 | [原子任务提交](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/TASK_SUBMISSION.md) | 该指南中的完整示例 |
+| 执行脚本并通知 Agent | [脚本与唤醒](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/SDK_SCRIPT_WAKEUPS.md)、[持久化收件箱](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/NOTIFICATION_INBOX.md) | [脚本回调](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/examples/sdk_script_wakeup.py) |
+| 编排任务依赖 | [SDK 操作](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/SDK.md) | [依赖任务](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/examples/dependent_tasks.py) |
+| 核对中断的外部操作 | [恢复](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/SDK_RECOVERY.md) | [Effect 恢复](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/examples/effect_recovery.py) |
+| 原地继续失败或取消的 Run | [同 Run 恢复](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/SDK.md#reopen-a-failed-run-in-place) | SDK 指南中的代码 |
+| 校验 LLM 输出并安排修复 | [输出契约](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/SDK_OUTPUT_CONTRACTS.md) | 按该指南的应用校验流程接入 |
+| 消费审计事件 | [接入 FAQ](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/SDK_INTEGRATION_FAQ.md) | [持久化审计](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/examples/durable_audit.py) |
+| 使用远程执行 | [沙箱运行时](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/SANDBOX_RUNTIME.md)、[适配器](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/SANDBOX_ADAPTERS.md) | 按指南配置对应服务 |
+| 查看 SQLite 积压和并发情况 | [SQLite 运维](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/SQLITE_OPERATIONS.md) | 在目标主机运行并发基准脚本 |
+| 激活本地恢复副本 | [本地恢复](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/LOCAL_RECOVERY.md) | [恢复演练](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/examples/local_restore.py) |
 
 ## 接入实际业务前
 
@@ -49,9 +49,9 @@
 当前 Orchestrator 使用 schema 4。旧存储需要按存储指南支持的步骤预检并复制升级，
 不能直接当作当前写库打开。
 
-复用旧存储前先看[存储与升级](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/docs/STORAGE_AND_UPGRADES.md)：
+复用旧存储前先看[存储与升级](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/STORAGE_AND_UPGRADES.md)：
 0.7 不会自动迁移旧 Orchestrator 数据库。
-部署限制见 [Windows 状态](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/docs/WINDOWS_RUNTIME.md)
-和 [Linux 清理验证](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/docs/PROCESS_CLEANUP_VALIDATION.md)。
+部署限制见 [Windows 状态](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/WINDOWS_RUNTIME.md)
+和 [Linux 清理验证](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/PROCESS_CLEANUP_VALIDATION.md)。
 
-由 Agent 实现接入时，请从英文 [DocsforAgents](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/DocsforAgents/README.md) 开始。
+由 Agent 实现接入时，请从英文 [DocsforAgents](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/DocsforAgents/README.md) 开始。

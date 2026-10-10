@@ -18,11 +18,11 @@ handles execution and delivery.
 7. [Troubleshooting](Troubleshooting): diagnose pending work, duplicates and recovery.
 8. [Integration engineering principles](Engineering-Principles): prepare durable deployments and evidence that can be reviewed.
 9. [Diagnostics and projections](Diagnostics-and-Projections): inspect deployment identity, persist events, and check work availability or cancellation.
-10. [Execution activity and supervision](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/docs/EXECUTION_OBSERVABILITY.md): read persisted activity, deadlines, child work and optional stall notifications.
+10. [Execution activity and supervision](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/EXECUTION_OBSERVABILITY.md): read persisted activity, deadlines, child work and optional stall notifications.
 
-Coding agents should start with [DocsforAgents](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/DocsforAgents/README.md).
-Detailed API contracts are maintained in [docs/SDK.md](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/docs/SDK.md) and the
-[public API guide](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/docs/PUBLIC_API.md). Some detailed guides are currently in
+Coding agents should start with [DocsforAgents](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/DocsforAgents/README.md).
+Detailed API contracts are maintained in [docs/SDK.md](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/SDK.md) and the
+[public API guide](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/PUBLIC_API.md). Some detailed guides are currently in
 Chinese; both language editions of this Wiki link to the same authoritative files.
 For reusable rules about versions, evidence, candidate freezing and safe object
 discovery, see the [integration engineering principles](Engineering-Principles).
@@ -32,7 +32,7 @@ discovery, see the [integration engineering principles](Engineering-Principles).
 These pages describe the 0.7.2 checkout, which requires Python 3.10 or later.
 Read documentation from the same revision as your code. Older releases may lack
 these entry points. Before opening an existing database, read
-[storage and upgrades](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/docs/STORAGE_AND_UPGRADES.md).
+[storage and upgrades](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/STORAGE_AND_UPGRADES.md).
 
 The core uses the Python standard library and SQLite. OpenSandbox is optional and
 requires its own dependency and service. Process isolation controls execution of

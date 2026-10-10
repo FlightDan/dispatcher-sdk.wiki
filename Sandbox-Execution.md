@@ -42,6 +42,6 @@ Real-container validation covered the full adapter flow, response-loss probes,
 nonzero exit, truncation and quoted artifact paths. It is functional evidence,
 not a production security or performance certification.
 
-Read the [runtime contract](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/docs/SANDBOX_RUNTIME.md),
-[adapter limits](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/docs/SANDBOX_ADAPTERS.md) and
-[validation record](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/docs/OPENSANDBOX_VALIDATION.md) before deployment.
+Read the [runtime contract](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/SANDBOX_RUNTIME.md),
+[adapter limits](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/SANDBOX_ADAPTERS.md) and
+[validation record](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/OPENSANDBOX_VALIDATION.md) before deployment.

@@ -47,6 +47,6 @@ Existing indeterminate effects remain unresolved after activation. Queued work
 can continue, while abandoned leases follow normal expiry and reaping. Never
 delete retirement, reservation, pending or read-only markers by hand.
 
-See [SQLite operations](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/docs/SQLITE_OPERATIONS.md),
-[storage upgrades](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/docs/STORAGE_AND_UPGRADES.md), and the
-[local recovery procedure](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/docs/LOCAL_RECOVERY.md).
+See [SQLite operations](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/SQLITE_OPERATIONS.md),
+[storage upgrades](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/STORAGE_AND_UPGRADES.md), and the
+[local recovery procedure](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/LOCAL_RECOVERY.md).

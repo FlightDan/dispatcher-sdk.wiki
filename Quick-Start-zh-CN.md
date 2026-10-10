@@ -23,7 +23,7 @@ python examples/managed_task.py
 42
 ```
 
-[该示例](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/examples/managed_task.py) 使用 `Dispatcher` 管理 Runtime、后台 Host、
+[该示例](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/examples/managed_task.py) 使用 `Dispatcher` 管理 Runtime、后台 Host、
 部署检查和通知收件箱。它用稳定的请求 ID 提交一个任务，并等待持久化结果。
 示例为了方便运行使用临时目录；实际应用应改用固定路径。
 
@@ -42,13 +42,13 @@ Wake conversation-42: succeeded
 report ready
 ```
 
-[脚本示例](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/examples/sdk_script_wakeup.py) 会提交任务并在后台执行。回调会先持久化
+[脚本示例](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/examples/sdk_script_wakeup.py) 会提交任务并在后台执行。回调会先持久化
 通知，示例再读取 stdout。它只打印结果；实际应用还需要由收件箱消费者读取通知并继续
 Agent 流程。后台任务运行期间要保持 Host 存活。原生 Windows
-的运行要求和已记录的验证范围详见[平台状态](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/docs/WINDOWS_RUNTIME.md)。
+的运行要求和已记录的验证范围详见[平台状态](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/WINDOWS_RUNTIME.md)。
 
 ## 接入自己的任务
 
 先看[托管任务](Managed-Tasks-zh-CN)。需要任务依赖、等待条件或显式 Run 决策时，
-再使用底层的[原子提交指南](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/docs/TASK_SUBMISSION.md)。接着可阅读
+再使用底层的[原子提交指南](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/TASK_SUBMISSION.md)。接着可阅读
 [接入指南](Integration-Guide-zh-CN)。

@@ -35,5 +35,5 @@ SDK 调用延迟。请保留 JSON 结果，作为部署证据。仓库记录的 
 激活不会替应用处理未决 Effect。排队任务可以继续；遗留租约按原有过期和 reap 流程处理。
 不要手工删除 retirement、reservation、pending 或只读标记。
 
-详细说明见 [SQLite 运维](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/docs/SQLITE_OPERATIONS.md)、
-[存储升级](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/docs/STORAGE_AND_UPGRADES.md)和[本地恢复流程](https://github.com/FlightDan/dispatcher-sdk/blob/524e1ff6e270ea0862fda2459270d4b26311e3ef/docs/LOCAL_RECOVERY.md)。
+详细说明见 [SQLite 运维](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/SQLITE_OPERATIONS.md)、
+[存储升级](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/STORAGE_AND_UPGRADES.md)和[本地恢复流程](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/LOCAL_RECOVERY.md)。
