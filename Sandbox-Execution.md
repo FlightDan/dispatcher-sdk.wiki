@@ -1,6 +1,6 @@
 # Sandbox execution
 
-[English](Sandbox-Execution) | [简体中文](Sandbox-Execution-zh-CN) | [Home](Home)
+[English](Sandbox-Execution.md) | [简体中文](Sandbox-Execution-zh-CN.md) | [Home](Home.md)
 
 The core sandbox protocol has no third-party dependency. A `SandboxHandler`
 persists remote lifecycle facts in a separate journal and exposes the provider
@@ -42,6 +42,6 @@ Real-container validation covered the full adapter flow, response-loss probes,
 nonzero exit, truncation and quoted artifact paths. It is functional evidence,
 not a production security or performance certification.
 
-Read the [runtime contract](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/SANDBOX_RUNTIME.md),
-[adapter limits](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/SANDBOX_ADAPTERS.md) and
-[validation record](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/OPENSANDBOX_VALIDATION.md) before deployment.
+Read the [runtime contract](https://github.com/FlightDan/dispatcher-sdk/blob/v0.7.3/docs/SANDBOX_RUNTIME.md),
+[adapter limits](https://github.com/FlightDan/dispatcher-sdk/blob/v0.7.3/docs/SANDBOX_ADAPTERS.md) and
+[validation record](https://github.com/FlightDan/dispatcher-sdk/blob/v0.7.3/docs/OPENSANDBOX_VALIDATION.md) before deployment.

@@ -1,6 +1,6 @@
 # Core concepts
 
-[English](Core-Concepts) | [简体中文](Core-Concepts-zh-CN) | [Home](Home)
+[English](Core-Concepts.md) | [简体中文](Core-Concepts-zh-CN.md) | [Home](Home.md)
 
 | Concept | Responsibility |
 | --- | --- |
@@ -19,7 +19,7 @@ With a started `Dispatcher`, `Dispatcher.submit()` creates the Run and task,
 wakes the background Host and returns a durable `Task` handle. Start the
 Dispatcher with `app.start()` or a `with` block. The application can wait for
 the result or consume saved result notifications. See
-[managed tasks](Managed-Tasks) for the short path.
+[managed tasks](Managed-Tasks.md) for the short path.
 
 The lower-level workflow creates a Run, records a task and dispatch intent,
 delivers the command, executes it, then synchronizes results. Use it when the
@@ -51,8 +51,8 @@ new work.
 
 `Task.observe()` and `Task.events()` read persisted execution facts without
 claiming work or changing its deadline. Handlers report activity through
-`HandlerContext.activity`; see [execution activity and supervision](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/EXECUTION_OBSERVABILITY.md)
+`HandlerContext.activity`; see [execution activity and supervision](https://github.com/FlightDan/dispatcher-sdk/blob/v0.7.3/docs/EXECUTION_OBSERVABILITY.md)
 for the limits of those facts and the optional stall workflow.
 
-See [SDK contracts](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/SDK.md), [recovery](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/SDK_RECOVERY.md) and
-[output validation](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/SDK_OUTPUT_CONTRACTS.md) for the detailed rules.
+See [SDK contracts](https://github.com/FlightDan/dispatcher-sdk/blob/v0.7.3/docs/SDK.md), [recovery](https://github.com/FlightDan/dispatcher-sdk/blob/v0.7.3/docs/SDK_RECOVERY.md) and
+[output validation](https://github.com/FlightDan/dispatcher-sdk/blob/v0.7.3/docs/SDK_OUTPUT_CONTRACTS.md) for the detailed rules.

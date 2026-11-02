@@ -1,6 +1,6 @@
 # Managed tasks
 
-[English](Managed-Tasks) | [简体中文](Managed-Tasks-zh-CN) | [Home](Home)
+[English](Managed-Tasks.md) | [简体中文](Managed-Tasks-zh-CN.md) | [Home](Home.md)
 
 `Dispatcher` is the primary API for a local task in 0.7. It owns the Runtime,
 Orchestrator, background Host and durable notification inbox in one SQLite file.
@@ -38,7 +38,7 @@ explicitly and cannot kill a blocked call.
 `task.observe()` and `task.events()` read saved execution facts without claiming
 work or changing deadlines. Handlers can report output, waits and progress through
 `context.activity`; stall policies are opt-in. See [execution activity and
-supervision](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/EXECUTION_OBSERVABILITY.md) for the reporting and recovery
+supervision](https://github.com/FlightDan/dispatcher-sdk/blob/v0.7.3/docs/EXECUTION_OBSERVABILITY.md) for the reporting and recovery
 contracts, including the reserved managed handler.
 
 ## Results and application work
@@ -60,7 +60,7 @@ resolve it through the advanced Runtime/Orchestrator APIs.
 Construction performs a schema and unfinished-handler binding check before it
 opens writers. `DeploymentMismatchError.report` describes a rejected deployment.
 `app.health()` is cheap and in-memory; `app.diagnostics()` runs bounded read-only
-SQLite queries. See the [full API contract](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/MANAGED_APPLICATION.md).
+SQLite queries. See the [full API contract](https://github.com/FlightDan/dispatcher-sdk/blob/v0.7.3/docs/MANAGED_APPLICATION.md).
 
 `close(timeout=...)` stops new work, drains result consumers and then stops the
 Host. A blocked callback can cause a timeout. Keep its dependencies alive and

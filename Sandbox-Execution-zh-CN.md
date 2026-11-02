@@ -1,6 +1,6 @@
 # 沙箱执行
 
-[English](Sandbox-Execution) | [简体中文](Sandbox-Execution-zh-CN) | [首页](Home-zh-CN)
+[English](Sandbox-Execution.md) | [简体中文](Sandbox-Execution-zh-CN.md) | [首页](Home-zh-CN.md)
 
 核心沙箱协议不依赖第三方包。`SandboxHandler` 把远程生命周期写入单独的 journal，
 并把 provider 注册成普通 Kernel handler。OpenSandbox 是可选适配器：
@@ -33,6 +33,6 @@ OpenSandbox 适配器支持 create/find/start/inspect/collect/terminate，能够
 响应丢失、非零退出、输出截断和带引号的产物路径。这些结果说明功能和恢复边界可用，
 不等于生产安全认证或性能认证。
 
-部署前请阅读[沙箱运行时契约](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/SANDBOX_RUNTIME.md)、
-[适配器限制](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/SANDBOX_ADAPTERS.md)和
-[OpenSandbox 验证记录](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/OPENSANDBOX_VALIDATION.md)。
+部署前请阅读[沙箱运行时契约](https://github.com/FlightDan/dispatcher-sdk/blob/v0.7.3/docs/SANDBOX_RUNTIME.md)、
+[适配器限制](https://github.com/FlightDan/dispatcher-sdk/blob/v0.7.3/docs/SANDBOX_ADAPTERS.md)和
+[OpenSandbox 验证记录](https://github.com/FlightDan/dispatcher-sdk/blob/v0.7.3/docs/OPENSANDBOX_VALIDATION.md)。

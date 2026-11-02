@@ -1,11 +1,11 @@
 # Integration engineering principles
 
-[English](Engineering-Principles) | [简体中文](Engineering-Principles-zh-CN) | [Home](Home)
+[English](Engineering-Principles.md) | [简体中文](Engineering-Principles-zh-CN.md) | [Home](Home.md)
 
 These principles make durable SDK integrations easier to operate and review.
 They describe application discipline; the SDK still owns execution, storage,
 leases and delivery, while the application owns business meaning and product
-acceptance. The [full guide](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/INTEGRATION_PRINCIPLES.md) contains the
+acceptance. The [full guide](https://github.com/FlightDan/dispatcher-sdk/blob/v0.7.3/docs/INTEGRATION_PRINCIPLES.md) contains the
 definitions and checklists.
 
 | Principle | Practice |
@@ -24,8 +24,8 @@ definitions and checklists.
 
 Write down the question, the acceptance criteria, the identity of the candidate
 and the evidence level that will answer it. Keep a matching deployment available
-for active durable work. Read [storage and upgrades](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/STORAGE_AND_UPGRADES.md)
-before reusing a database and [recovery](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/SDK_RECOVERY.md) before retrying
+for active durable work. Read [storage and upgrades](https://github.com/FlightDan/dispatcher-sdk/blob/v0.7.3/docs/STORAGE_AND_UPGRADES.md)
+before reusing a database and [recovery](https://github.com/FlightDan/dispatcher-sdk/blob/v0.7.3/docs/SDK_RECOVERY.md) before retrying
 an interrupted effect.
 
 ## Before reporting success
@@ -36,4 +36,4 @@ dependency, generated artifact or acceptance rule changed. A green test count,
 stable hash or Agent self-report is only as strong as the evidence level and
 authority behind it.
 
-For coding-agent workflows, use the [verification checklist](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/DocsforAgents/VERIFICATION.md).
+For coding-agent workflows, use the [verification checklist](https://github.com/FlightDan/dispatcher-sdk/blob/v0.7.3/DocsforAgents/VERIFICATION.md).

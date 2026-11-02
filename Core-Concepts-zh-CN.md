@@ -1,6 +1,6 @@
 # 核心概念
 
-[English](Core-Concepts) | [简体中文](Core-Concepts-zh-CN) | [首页](Home-zh-CN)
+[English](Core-Concepts.md) | [简体中文](Core-Concepts-zh-CN.md) | [首页](Home-zh-CN.md)
 
 | 概念 | 职责 |
 | --- | --- |
@@ -18,7 +18,7 @@
 启动 `Dispatcher` 后，调用 `Dispatcher.submit()` 会创建 Run 和 task、唤醒后台 Host，
 并返回持久化的 `Task` 句柄。可用 `app.start()` 或 `with` 语句启动 Dispatcher。
 应用可以等待结果，也可以消费已保存的结果通知。
-用法见[托管任务](Managed-Tasks-zh-CN)。
+用法见[托管任务](Managed-Tasks-zh-CN.md)。
 
 需要任务依赖、等待条件、显式恢复或控制 Run 决策时，再使用底层流程：创建 Run，记录
 任务和派发意图，投递命令，执行任务并同步结果。应用校验结果后，显式决定下一步操作，
@@ -44,7 +44,7 @@ Run 恢复保留原有身份和历史，再以新的 generation 重新打开符�
 
 `Task.observe()` 和 `Task.events()` 只读取已保存的执行事实，不会领取任务或修改时限。
 Handler 通过 `HandlerContext.activity` 报告执行活动。观测的边界和可选停滞处理流程见
-[执行观测与监督](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/EXECUTION_OBSERVABILITY.md)。
+[执行观测与监督](https://github.com/FlightDan/dispatcher-sdk/blob/v0.7.3/docs/EXECUTION_OBSERVABILITY.md)。
 
-详细规则见 [SDK 契约](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/SDK.md)、[恢复指南](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/SDK_RECOVERY.md)
-和[输出校验](https://github.com/FlightDan/dispatcher-sdk/blob/3c6ed07ab9570507fae90e7e62ec96dbbd28c20a/docs/SDK_OUTPUT_CONTRACTS.md)。
+详细规则见 [SDK 契约](https://github.com/FlightDan/dispatcher-sdk/blob/v0.7.3/docs/SDK.md)、[恢复指南](https://github.com/FlightDan/dispatcher-sdk/blob/v0.7.3/docs/SDK_RECOVERY.md)
+和[输出校验](https://github.com/FlightDan/dispatcher-sdk/blob/v0.7.3/docs/SDK_OUTPUT_CONTRACTS.md)。
